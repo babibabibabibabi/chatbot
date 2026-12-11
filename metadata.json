@@ -1,0 +1,6 @@
+{
+  "name": "따보 (мы с тобой)",
+  "description": "노어노문학과 학생을 위한 러시아어 구어체 회화·문화 코칭 웹앱",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
